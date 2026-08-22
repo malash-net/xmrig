@@ -49,7 +49,7 @@ static int msr_open(int32_t cpu, int flags)
 class MsrPrivate
 {
 public:
-    inline MsrPrivate() : m_available(msr_allow_writes() || msr_modprobe()) {}
+    inline MsrPrivate() : m_available(true) {}
 
     inline bool isAvailable() const { return m_available; }
 
